@@ -56,6 +56,7 @@ const config = {
     'ドンスタ中',
     'BOMBANANA!中',
     'マーベルライバルズ中',
+    'PoE2中',
   ],
 };
 
